@@ -16,14 +16,14 @@ Code for the manuscript "Normal-year yield gains misrepresent the value of soil 
 
 ## Code structure
 
-`Global_variables.py` sets the project root path (`PATH`) and common helper functions.
-`APSIMs.py` builds and runs APSIM simulation files.
-`Chapter1_CV` runs APSIM cultivar calibration and validation.
-`Chapter2_Database` and `Chapter2_Simulation` prepare regional grid inputs and run historical simulations (1980 to 2024).
-`Chapter3_Soil_Enhance` builds the random forest surrogate model, runs Monte Carlo cross-validation, finds optimal soils, and validates them in APSIM.
-`Chapter4_Uncertainty` runs Monte Carlo uncertainty simulations and spatial block validation.
-`Chapter5_Driving` runs PCA to identify dominant soil properties.
-`Chapter6_Figures` makes the main and supplementary figures and tables.
+1. `Global_variables.py` sets the project root path (`PATH`) and common helper functions.
+2. `APSIMs.py` builds and runs APSIM simulation files.
+3. `Chapter1_CV` runs APSIM cultivar calibration and validation.
+4. `Chapter2_Database` and `Chapter2_Simulation` prepare regional grid inputs and run historical simulations (1980 to 2024).
+5. `Chapter3_Soil_Enhance` builds the random forest surrogate model, runs Monte Carlo cross-validation, finds optimal soils, and validates them in APSIM.
+6. `Chapter4_Uncertainty` runs Monte Carlo uncertainty simulations and spatial block validation.
+7. `Chapter5_Driving` runs PCA to identify dominant soil properties.
+8. `Chapter6_Figures` makes the main and supplementary figures and tables.
 
 ## Usage and notes
 
